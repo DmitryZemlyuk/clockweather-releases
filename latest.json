@@ -1,6 +1,6 @@
 {
-  "version": "3.23.3",
-  "url": "https://raw.githubusercontent.com/DmitryZemlyuk/clockweather-releases/main/apk/ClockWeather-3.23.3.apk",
-  "size": 378744,
-  "notes": "The frost warning shows only in spring and autumn, when nights are normally above zero, not all winter."
+  "version": "3.23.4",
+  "url": "https://raw.githubusercontent.com/DmitryZemlyuk/clockweather-releases/main/apk/ClockWeather-3.23.4.apk",
+  "size": 378748,
+  "notes": "Widget: the disk and RAM bars narrow to fit when the weather column is wide, so the \"GB\" value is no longer cut off."
 }
